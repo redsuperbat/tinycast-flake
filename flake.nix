@@ -9,11 +9,11 @@
       package = { lib, stdenvNoCC, fetchurl, _7zz }:
         stdenvNoCC.mkDerivation (finalAttrs: {
           pname = "tinycast";
-          version = "0.12.15";
+          version = "0.17.0";
 
           src = fetchurl {
             url = "https://github.com/abue-ammar/tinycast/releases/download/v${finalAttrs.version}/Tinycast-${finalAttrs.version}.dmg";
-            hash = "sha256-6ZFd23uDOUKGZOIsWuHRa1BrtLr39x1JbDfbBuf0RYk=";
+            hash = "sha256-1OCyM1cGxUF6Se+P+ZOPBkYNAfDLzLIISBT2kH23TTE=";
           };
 
           # APFS dmg, which undmg cannot read.
